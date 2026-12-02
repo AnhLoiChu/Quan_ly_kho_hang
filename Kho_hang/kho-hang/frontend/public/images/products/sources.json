@@ -1,0 +1,158 @@
+{
+  "FK-BF01": {
+    "file": "FK-BF01.jpg",
+    "match": "exact",
+    "source": "https://cdn.shopify.com/s/files/1/0593/5418/5889/files/01_d3d313da-e602-41a0-94ad-f322694abaf7.jpg?v=1742868134",
+    "page": "https://flowerknows.co/products/flower-knows-butterfly-cloud-collar-collection-glossy-lipstick"
+  },
+  "FK-BF02": {
+    "file": "FK-BF02.jpg",
+    "match": "exact",
+    "source": "https://cdn.shopify.com/s/files/1/0593/5418/5889/files/02_00ceb288-5c5c-46e2-b4e3-9ebf6ecaa5a8.jpg?v=1742868134",
+    "page": "https://flowerknows.co/products/flower-knows-butterfly-cloud-collar-collection-glossy-lipstick"
+  },
+  "FK-BF03": {
+    "file": "FK-BF03.jpg",
+    "match": "exact",
+    "source": "https://cdn.shopify.com/s/files/1/0593/5418/5889/files/03_120520a9-b34b-4b7d-a448-a6b831dac5b4.jpg?v=1742868134",
+    "page": "https://flowerknows.co/products/flower-knows-butterfly-cloud-collar-collection-glossy-lipstick"
+  },
+  "FK-BF04": {
+    "file": "FK-BF04.jpg",
+    "match": "exact",
+    "source": "https://cdn.shopify.com/s/files/1/0593/5418/5889/files/04_974494f2-6955-4772-b9ef-7ee4ac7f03be.jpg?v=1747709262",
+    "page": "https://flowerknows.co/products/flower-knows-butterfly-cloud-collar-collection-glossy-lipstick"
+  },
+  "FK-BF05": {
+    "file": "FK-BF05.jpg",
+    "match": "line",
+    "source": "https://cdn.shopify.com/s/files/1/0593/5418/5889/files/01_d3d313da-e602-41a0-94ad-f322694abaf7.jpg?v=1742868134",
+    "page": "https://flowerknows.co/products/flower-knows-butterfly-cloud-collar-collection-glossy-lipstick"
+  },
+  "FK-BF06": {
+    "file": "FK-BF06.jpg",
+    "match": "line",
+    "source": "https://cdn.shopify.com/s/files/1/0593/5418/5889/files/01_d3d313da-e602-41a0-94ad-f322694abaf7.jpg?v=1742868134",
+    "page": "https://flowerknows.co/products/flower-knows-butterfly-cloud-collar-collection-glossy-lipstick"
+  },
+  "FK-BF07": {
+    "file": "FK-BF07.jpg",
+    "match": "exact",
+    "source": "https://cdn.shopify.com/s/files/1/0593/5418/5889/files/07_f66e725c-8a2d-46f2-a65c-352d5dd11ab6.jpg?v=1747709262",
+    "page": "https://flowerknows.co/products/flower-knows-butterfly-cloud-collar-collection-glossy-lipstick"
+  },
+  "FK-BF08": {
+    "file": "FK-BF08.jpg",
+    "match": "exact",
+    "source": "https://cdn.shopify.com/s/files/1/0593/5418/5889/files/08_90edf99c-d3d1-4632-8ca5-9535218c8685.jpg?v=1747709262",
+    "page": "https://flowerknows.co/products/flower-knows-butterfly-cloud-collar-collection-glossy-lipstick"
+  },
+  "FK-LAE01": {
+    "file": "FK-LAE01.jpg",
+    "match": "exact",
+    "source": "https://cdn.shopify.com/s/files/1/0593/5418/5889/files/ec25942077e080c392d7cb4696caea57.jpg?v=1761982588",
+    "page": "https://flowerknows.co/products/little-angel-9-color-eyeshadow-palette"
+  },
+  "FK-LAE02": {
+    "file": "FK-LAE02.jpg",
+    "match": "exact",
+    "source": "https://cdn.shopify.com/s/files/1/0593/5418/5889/files/590a8334bd8ab755509375e386f047d6.jpg?v=1761982588",
+    "page": "https://flowerknows.co/products/little-angel-9-color-eyeshadow-palette"
+  },
+  "FK-LAH01": {
+    "file": "FK-LAH01.jpg",
+    "match": "line",
+    "source": "https://cdn.shopify.com/s/files/1/0593/5418/5889/files/img_v3_0216m_644813f9-5fe5-421d-a004-091e0c17f45g.jpg?v=1792728550",
+    "page": "https://flowerknows.co/products/little-angel-embossed-highlighter"
+  },
+  "FK-LAH02": {
+    "file": "FK-LAH02.jpg",
+    "match": "exact",
+    "source": "https://cdn.shopify.com/s/files/1/0593/5418/5889/files/04_7adb6ec1-6a53-4b51-85a6-21f84f551e5c.jpg?v=1755696257",
+    "page": "https://flowerknows.co/products/little-angel-embossed-highlighter"
+  },
+  "FK-MFB01": {
+    "file": "FK-MFB01.jpg",
+    "match": "line",
+    "source": "https://cdn.shopify.com/s/files/1/0593/5418/5889/files/01_1169cba9-1571-42e1-bc02-c0b621cce7e5.jpg?v=1753867957",
+    "page": "https://flowerknows.co/products/midsummer-fairytales-velvet-embossed-blush-usa"
+  },
+  "FK-MFH01": {
+    "file": "FK-MFH01.jpg",
+    "match": "exact",
+    "source": "https://cdn.shopify.com/s/files/1/0593/5418/5889/files/03_1fb5cd66-620f-49ed-896f-5beb6dc8cd28.jpg?v=1761631374",
+    "page": "https://flowerknows.co/products/midsummer-fairytales-liquid-highlighter-multichrome"
+  },
+  "FK-MFH02": {
+    "file": "FK-MFH02.jpg",
+    "match": "exact",
+    "source": "https://cdn.shopify.com/s/files/1/0593/5418/5889/files/04_3e64b36b-dadf-4bd8-b4b9-6d4247f848ef.jpg?v=1761631374",
+    "page": "https://flowerknows.co/products/midsummer-fairytales-liquid-highlighter-multichrome"
+  },
+  "FK-SBE01": {
+    "file": "FK-SBE01.jpg",
+    "match": "exact",
+    "source": "https://cdn.shopify.com/s/files/1/0593/5418/5889/files/0c56f26dc3dc9faa522505c31c2bec60_5cb3efeb-e5af-4417-a64e-8cce0d7ff29f.jpg?v=1749707668",
+    "page": "https://flowerknows.co/products/swan-ballet-six-color-makeup-palette-us"
+  },
+  "FK-SBE02": {
+    "file": "FK-SBE02.jpg",
+    "match": "exact",
+    "source": "https://cdn.shopify.com/s/files/1/0593/5418/5889/files/f52e55875c178e30ec582a067763e67d_a3b758a3-f2bd-4d3e-ad90-56808c970a97.jpg?v=1761982613",
+    "page": "https://flowerknows.co/products/swan-ballet-six-color-makeup-palette-us"
+  },
+  "FK-SR01": {
+    "file": "FK-SR01.jpg",
+    "match": "exact",
+    "source": "https://cdn.shopify.com/s/files/1/0593/5418/5889/files/01_0a642720-86cc-4b20-82f3-9c76902c8b64.jpg?v=1755776782",
+    "page": "https://flowerknows.co/products/strawberry-rococo-cloud-lip-cream"
+  },
+  "FK-SR02": {
+    "file": "FK-SR02.jpg",
+    "match": "exact",
+    "source": "https://cdn.shopify.com/s/files/1/0593/5418/5889/files/02_ef8f786b-ee77-46c5-8aed-b574422b9793.jpg?v=1755776782",
+    "page": "https://flowerknows.co/products/strawberry-rococo-cloud-lip-cream"
+  },
+  "FK-SR03": {
+    "file": "FK-SR03.jpg",
+    "match": "exact",
+    "source": "https://cdn.shopify.com/s/files/1/0593/5418/5889/files/03_16712a58-a369-4048-84d7-8229a5911a0d.jpg?v=1751278519",
+    "page": "https://flowerknows.co/products/strawberry-rococo-cloud-lip-cream"
+  },
+  "FK-SR04": {
+    "file": "FK-SR04.jpg",
+    "match": "exact",
+    "source": "https://cdn.shopify.com/s/files/1/0593/5418/5889/files/04_63d73b09-32c3-4c26-9c0f-2507a59e0ceb.jpg?v=1751278519",
+    "page": "https://flowerknows.co/products/strawberry-rococo-cloud-lip-cream"
+  },
+  "FK-SR05": {
+    "file": "FK-SR05.jpg",
+    "match": "exact",
+    "source": "https://cdn.shopify.com/s/files/1/0593/5418/5889/files/05_e044d404-781c-4aef-97dc-e7d6de45aa3d.jpg?v=1751278519",
+    "page": "https://flowerknows.co/products/strawberry-rococo-cloud-lip-cream"
+  },
+  "FK-SR06": {
+    "file": "FK-SR06.jpg",
+    "match": "exact",
+    "source": "https://cdn.shopify.com/s/files/1/0593/5418/5889/files/06_d90d59b9-6238-4d80-829e-1eccd8e16cf0.jpg?v=1751278519",
+    "page": "https://flowerknows.co/products/strawberry-rococo-cloud-lip-cream"
+  },
+  "FK-SR07": {
+    "file": "FK-SR07.jpg",
+    "match": "exact",
+    "source": "https://cdn.shopify.com/s/files/1/0593/5418/5889/files/07_4dcf8c60-0c2c-4deb-8fc5-ba6e176fe68b.jpg?v=1751278519",
+    "page": "https://flowerknows.co/products/strawberry-rococo-cloud-lip-cream"
+  },
+  "FK-SR08": {
+    "file": "FK-SR08.jpg",
+    "match": "exact",
+    "source": "https://cdn.shopify.com/s/files/1/0593/5418/5889/files/08_c3c6bea9-8430-484b-bb9c-036b0f0de07e.jpg?v=1751278519",
+    "page": "https://flowerknows.co/products/strawberry-rococo-cloud-lip-cream"
+  },
+  "FK-SR09": {
+    "file": "FK-SR09.jpg",
+    "match": "exact",
+    "source": "https://cdn.shopify.com/s/files/1/0593/5418/5889/files/09_6d77dfd4-fab5-4ec9-8591-62586deacdf7.jpg?v=1742888933",
+    "page": "https://flowerknows.co/products/strawberry-rococo-cloud-lip-cream"
+  }
+}

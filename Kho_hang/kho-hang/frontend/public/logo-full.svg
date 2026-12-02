@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 72" role="img" aria-label="Mushie Mushie Cosmetic">
+  <title>Mushie Mushie Cosmetic</title>
+  <!-- Logo đầy đủ (biểu tượng + chữ) – dùng cho in ấn, slide thuyết trình -->
+  <image href="logo.svg" x="4" y="4" width="64" height="64"/>
+  <text x="80" y="40" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="700" fill="#be185d">Mushie Mushie</text>
+  <text x="82" y="60" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" letter-spacing="6" fill="#9d174d">COSMETIC</text>
+</svg>
